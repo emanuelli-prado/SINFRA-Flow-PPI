@@ -23,4 +23,6 @@ Anote o identificador do commit, a versão do Python e das bibliotecas, os coman
 
 ## Manter o repositório público
 
-Publique somente dados autorizados. Mantenha fora do histórico os arquivos de credenciais, imagens institucionais, pesos, diretórios de treinamento e o ZIP bruto da USP. Use o protocolo de partições portátil para a auditoria.
+Publique somente dados autorizados. Mantenha fora do histórico os arquivos de credenciais, imagens institucionais, o ZIP bruto da USP e os diretórios gerados por novos treinos. Use o protocolo de partições portátil para a auditoria.
+
+A [pasta do treino exploratório](../piloto_usp/resultados_reais/treinamento_exploratorio/) reúne os dois arquivos de pesos recuperados, a configuração, o registro de validação e os [identificadores SHA-256](../piloto_usp/resultados_reais/treinamento_exploratorio/Evidencias_YOLO_Exploratorio.md). Para conferir os arquivos, compare os identificadores sem carregar os modelos. A demonstração da Parte A e os dois scripts de conferência dispensam esses pesos. O arquivo `.gitignore` continua excluindo novos pesos por padrão.
