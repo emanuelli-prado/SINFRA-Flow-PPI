@@ -26,6 +26,8 @@ O detector previu entre 12 e 326 caixas em imagens com 2 a 10 eixos anotados. Ho
 
 ## Alcance da avaliação
 
-Recalculamos o erro absoluto médio e a frequência de acertos exatos. O mAP50 de 0,01214 é o valor registrado no [arquivo de comparação](resultados_reais/comparacao_baseline_yolo_REAL.csv). Recalculá-lo exigiria as detecções individuais e as caixas de referência. A conferência numérica não incluiu um novo treinamento nem uma inspeção dos pesos.
+Recalculamos o erro absoluto médio e a frequência de acertos exatos. O mAP50 de 0,01214 é o valor registrado no [arquivo de comparação](resultados_reais/comparacao_baseline_yolo_REAL.csv). Recalculá-lo exigiria as detecções individuais e as caixas de referência. Não repetimos o treinamento na auditoria numérica.
+
+Em 15/12/2026, conferimos separadamente os [arquivos do treino exploratório](resultados_reais/treinamento_exploratorio/Evidencias_YOLO_Exploratorio.md). O mAP50 de 0,0001 corresponde à validação de uma época. Ainda não identificamos quais pesos geraram as previsões de teste usadas na tabela acima.
 
 A [fila exploratória](resultados_reais/ranking_revisao_REAL.csv) selecionou 18 imagens sob limite hipotético de 90 minutos. A falha de contagem impede recomendar essa fila para uso em campo. Precisamos examinar as anotações, sua conversão e as detecções para identificar a origem do erro. O estudo não avalia a condição de eixo suspenso.
