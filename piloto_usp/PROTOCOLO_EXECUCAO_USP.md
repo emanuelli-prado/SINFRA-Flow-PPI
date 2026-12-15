@@ -1,27 +1,21 @@
-# Piloto USP — apêndice técnico (estado: resultados recebidos, detector com desempenho inadequado)
+# Contagem de eixos em fotografias de caminhões
 
-## Origem e escopo
-**Fonte verificada:** https://zenodo.org/records/7695824, *Truck Image Dataset*, v2.0.0, autores Leandro Arab Marcomini e André Luiz Cunha (USP). 727 imagens anotadas de caminhões, tomadas de três câmeras em cinco locais de São Paulo, com objetos Truck, Axle, Tandem e Tridem, em JPG e JSON LabelMe. Licença: CC BY 4.0. Download original: `Truck.zip`, aproximadamente 640,6 MB. O uso requer atribuição da fonte.
+## Fonte e unidade de análise
 
-O piloto aborda contagem das anotações de `Axle`. **Não há rótulo da condição de eixo suspenso.** Não é tecnicamente válido alegar que contar eixos visíveis prova suspensão, contato com pista, infração ou pesagem.
+Utilizamos como referência o [Truck Image Dataset, versão 2.0.0](https://doi.org/10.5281/zenodo.7695824), de Leandro Arab Marcomini e André Luiz Cunha, USP, sob licença CC BY 4.0. O conjunto reúne 727 fotografias laterais com anotações LabelMe. Cada observação corresponde a uma fotografia. O alvo é a soma dos objetos da classe `Axle` na imagem. As classes `Tandem` e `Tridem` não são adicionadas a essa contagem.
 
-## Método presente no notebook
-1. Baixar `Truck.zip` pela API Zenodo e registrar origem, versão, URL, tamanho e checksum.
-2. Extrair apenas imagens e anotações, verificar correspondência e qualidade dos pares.
-3. Converter a classe `Axle` de LabelMe para formato YOLO, após inspecionar visualmente anotação e taxonomia.
-4. Agrupar fotografias por vídeo/captura inferido dos nomes dos arquivos; segregar treino, validação e teste por grupo, verificando que não há compartilhamento de origens.
-5. Criar baseline de contagem usando mediana dos alvos no treino.
-6. Treinar YOLO11n para caixas `Axle` com 10 épocas, utilizando apenas treino/validação.
-7. Avaliar no teste reservado: MAE de contagem, acerto exato e mAP50; examinar matriz de erros e exemplos visuais.
-8. Gerar a fila heurística por incerteza observável, sem usar gabarito do conjunto de teste para decidir prioridades.
+O [registro de origem](resultados_reais/proveniencia.json) contém o DOI, a versão, o tamanho e os identificadores de integridade do arquivo. O conjunto original ocupa aproximadamente 641 MB.
 
-## Estado da evidência — 14/12/2026
-- Código de treino/avaliação localizado no notebook unificado.
-- Foram recebidos seis arquivos de resultados do grupo com status declarando treino realizado. O teste informado contém 217 fotografias reais, e os CSVs conferem numericamente.
-- A avaliação informa MAE 116,1060 e acerto exato 0% para YOLO11n; o baseline por mediana tem MAE 1,6313. mAP50 reportado: 0,01214. Resultado **negativo**, com supercontagem.
-- Não foram disponibilizados pesos de treino/logs/arquivos de imagens para reprodução independente do YOLO.
-- A auditoria documental pode ser executada com `python scripts/auditar_resultados_usp.py` sem download.
-- Nenhuma avaliação de eixo suspenso efetuada.
+## Procedimento do piloto
 
-## Relato correto na banca
-“O experimento principal demonstra um pipeline de classificação e otimização com dados sintéticos. Como apêndice, disponibilizamos um protocolo de detecção e contagem de eixos em fotografias reais e anotadas da USP, cuja avaliação quantitativa enviada pelo grupo mostrou resultado insatisfatório: YOLO MAE 116,1060 versus baseline 1,6313 e mAP50 0,01214. Os cálculos do CSV foram conferidos, mas o treinamento ainda não foi reproduzido independentemente. Não confundimos AP da classificação sintética com mAP da detecção real.”
+1. Associamos os nomes das imagens às anotações e identificamos o grupo de vídeo a partir do nome do arquivo.
+2. Separamos os grupos em treino, validação e teste. A planilha registra 369, 141 e 217 imagens, respectivamente.
+3. Definimos a previsão de referência pela mediana do treino, equivalente a três eixos por imagem.
+4. Comparamos as contagens do YOLO11n com as anotações das mesmas 217 imagens de teste. Usamos o erro absoluto médio e a proporção de acertos exatos.
+5. Examinamos separadamente uma fila exploratória baseada em sinais de incerteza do detector, limitada a 90 minutos. Cada imagem recebeu um custo hipotético de cinco minutos.
+
+## Reprodução
+
+Para conferir os números das planilhas, execute `python scripts/auditar_resultados_usp.py` na raiz do projeto. Para refazer o treino, use o [notebook independente](../notebooks/SINFRA_Flow_Treinamento_USP_Independente_Colab.ipynb). Esse procedimento baixa a base, converte as caixas para o formato YOLO e prevê dez épocas de ajuste. A execução de conferência da entrega limitou-se à auditoria numérica.
+
+O [relatório de resultados](RELATORIO_RESULTADOS_REAIS_USP.md) descreve os erros e as limitações. Uma contagem de eixos visíveis não permite determinar quais estão suspensos.

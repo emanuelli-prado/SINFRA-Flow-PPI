@@ -1,31 +1,31 @@
-# Piloto USP — avaliação documental das saídas reais recebidas (14/12/2026)
+# Resultados do piloto da USP
 
-**Status:** arquivos de resultados fornecidos pela equipe. O arquivo `status_execucao_real.json` declara `treinamento_yolo_realizado=true`; neste trabalho de auditoria **não foi executado novamente** o treinamento nem verificado o checkpoint/arquivo de pesos ou as imagens e labels originais.
+## O que comparamos
 
-## Proveniência
+Analisamos as previsões do YOLO11n e de uma referência que atribui a todas as imagens a mediana do treino, de três eixos. Usamos a [planilha de partições](resultados_reais/protocolo_split_PORTATIL.csv) e a [tabela de teste](resultados_reais/avaliacao_teste_real.csv) do *Truck Image Dataset* [v2.0.0](https://doi.org/10.5281/zenodo.7695824).
 
-Truck Image Dataset v2.0.0 (Marcomini e Cunha, Universidade de São Paulo), DOI: https://doi.org/10.5281/zenodo.7695824. O repositório Zenodo confirma 727 imagens e anotação LabelMe com classes Truck, Axle, Tandem e Tridem. Licença CC BY 4.0. O arquivo `proveniencia.json` registra o checksum informado na origem. A auditoria numérica usou as planilhas e não recalculou o hash do ZIP bruto de 640,6 MB.
+| Partição | Imagens | Grupos inferidos |
+|---|---:|---:|
+| Treino | 369 | 22 |
+| Validação | 141 | 6 |
+| Teste | 217 | 8 |
+| Total | 727 | 36 |
 
-## Validações possíveis com os arquivos recebidos
+Os identificadores de grupo não se repetem entre partições. Os 217 nomes de arquivo do teste coincidem com os da tabela de avaliação.
 
-- **727 imagens** únicas, **36 grupos** inferidos de vídeo; 369 treino (22 grupos), 141 validação (6 grupos), 217 teste (8 grupos).
-- Nenhum identificador de grupo se repete entre treino, validação e teste na planilha. Isso não substitui inspeção sobre independência real das capturas.
-- Os **217 arquivos** de `avaliacao_teste_real.csv` coincidem com o split teste e o erro absoluto individual foi corretamente calculado.
-- Mediana do alvo no treino = **3 eixos**. Baseline MAE **1,6313** e acerto exato **23,50%**, recalculados sobre o teste.
-- YOLO11n MAE **116,1060** e acerto exato **0%**, recalculados sobre o teste; mAP50 **0,01214** informado no CSV de comparação (não recalculável sem as detecções/labels originais).
-- Eixos anotados variam de **2 a 10** e caixas previstas de **12 a 326** no teste, indicando erro grave de supercontagem.
-- A fila heurística lista 217 imagens, com **18** selecionadas, total hipotético **90 minutos** (5 min/imagem). A fila não deve ser descrita como ranking operacional validado; seu detector de origem é pouco confiável.
+## Resultados de contagem
 
-## Conclusão científica
+| Método | Erro absoluto médio em eixos por imagem | Acerto exato |
+|---|---:|---:|
+| Mediana do treino | 1,6313 | 23,50% |
+| YOLO11n | 116,1060 | 0,00% |
 
-O piloto usa uma base de imagens reais e **apresenta um resultado negativo** no experimento enviado: o YOLO tem desempenho muito inferior ao baseline em contagem de eixos. Este resultado pode ser apresentado com transparência, pois evidencia uma limitação do estágio atual. Não se deve afirmar que a contagem de eixos ou o mAP foram bem-sucedidos, nem que o modelo detecta eixo suspenso, que não é um rótulo avaliado.
+O detector previu entre 12 e 326 caixas em imagens com 2 a 10 eixos anotados. Houve supercontagem em todas as imagens de teste. A referência obteve menor erro absoluto médio e maior proporção de acertos exatos.
 
-As possíveis causas (múltiplas falsas detecções, problemas de anotação ou conversão, tamanho de imagem, limiar de confiança, falta de treino) **não foram diagnosticadas**; são hipóteses que só podem ser examinadas com imagens, labels, pesos e logs.
+![Contagens anotadas e previstas no teste de 217 imagens](resultados_reais/diagnostico_contagem_REAL.png)
 
-## O que ainda falta para auditar a execução de ponta a ponta
+## Alcance da avaliação
 
-1. Checkpoint YOLO treinado e logs do treino (versões, épocas, parâmetros e semente).
-2. Imagens/labels originais públicas ou download validado por checksum, com inspeção visual de anotações.
-3. Inferência repetida no teste reservado, mantendo o mesmo split e as mesmas métricas.
-4. Investigação do excesso de detecções e, caso haja ajustes, novo protocolo sem usar o teste para escolher hiperparâmetros.
+Recalculamos o erro absoluto médio e a frequência de acertos exatos. O mAP50 de 0,01214 é o valor registrado no [arquivo de comparação](resultados_reais/comparacao_baseline_yolo_REAL.csv). Recalculá-lo exigiria as detecções individuais e as caixas de referência. A conferência numérica não incluiu um novo treinamento nem uma inspeção dos pesos.
 
+A [fila exploratória](resultados_reais/ranking_revisao_REAL.csv) selecionou 18 imagens sob limite hipotético de 90 minutos. A falha de contagem impede recomendar essa fila para uso em campo. Precisamos examinar as anotações, sua conversão e as detecções para identificar a origem do erro. O estudo não avalia a condição de eixo suspenso.
