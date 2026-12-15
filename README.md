@@ -54,13 +54,19 @@ No piloto complementar, investigamos a contagem de eixos visíveis por fotografi
 | Mediana do treino (3 eixos) | 1,6313 | 23,50% |
 | YOLO11n | 116,1060 | 0,00% |
 
-**O detector superestimou as contagens nas 217 imagens de teste.** As anotações variam de 2 a 10 eixos e as previsões variam de 12 a 326. Os CSVs permitem recalcular o erro e o acerto. Recalculamos as métricas de contagem. Mantivemos o mAP50 de 0,01214 registrado no piloto. A conferência não incluiu novo treinamento, inspeção de pesos ou recálculo do mAP50.
+**O detector superestimou as contagens nas 217 imagens de teste.** As anotações variam de 2 a 10 eixos e as previsões variam de 12 a 326. Recalculamos o erro médio e o acerto exato a partir das previsões por imagem. O mAP50 de 0,01214 consta na [tabela do piloto](piloto_usp/resultados_reais/comparacao_baseline_yolo_REAL.csv). Não repetimos o treino nem recalculamos o mAP50.
 
 ![Contagens de referência e previsões do detector no teste da USP](piloto_usp/resultados_reais/diagnostico_contagem_REAL.png)
 
 [Avaliação por imagem](piloto_usp/resultados_reais/avaliacao_teste_real.csv) · [Protocolo do piloto](piloto_usp/PROTOCOLO_EXECUCAO_USP.md) · [Relatório do piloto](piloto_usp/RELATORIO_RESULTADOS_REAIS_USP.md)
 
-O [notebook de treino independente](notebooks/SINFRA_Flow_Treinamento_USP_Independente_Colab.ipynb) é opcional. A execução baixa cerca de 641 MB do Zenodo e prevê 10 épocas de treino. Recomenda-se GPU. O notebook exporta os pesos, as configurações e as métricas para comparar execuções.
+### O que mostram os arquivos recuperados?
+
+Em 15/12/2026, conferimos os [arquivos de um treino exploratório](piloto_usp/resultados_reais/treinamento_exploratorio/Evidencias_YOLO_Exploratorio.md) do YOLO11n. A [configuração](piloto_usp/resultados_reais/treinamento_exploratorio/args.yaml) registra **1 época, imagens de 320 px e uso de CPU**. O [registro de validação](piloto_usp/resultados_reais/treinamento_exploratorio/results.csv) informa mAP50 de 0,0001. Esse arquivo não traz o erro de contagem nas 217 imagens de teste.
+
+**Ainda não confirmamos se os pesos `best.pt` e `last.pt` geraram as previsões do piloto.** Mantivemos os resultados da tabela acima. A [reprodução independente](documentacao/PENDENCIAS_VALIDACAO.md) continua pendente.
+
+O [notebook de treino independente](notebooks/SINFRA_Flow_Treinamento_USP_Independente_Colab.ipynb) é opcional. Ele baixa cerca de 641 MB do Zenodo e prevê uma nova execução de 10 épocas com imagens de 640 px, de preferência em GPU. O notebook exporta os pesos, as configurações e as métricas para comparar execuções.
 
 ## Reprodução local
 

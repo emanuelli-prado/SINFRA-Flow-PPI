@@ -30,13 +30,13 @@
     },
     {
       "caminho": "README.md",
-      "bytes": 7110,
-      "sha256": "8817bfeb777f7baad15bfef6a64fc5533969f279b5727b50d338e865d520b0a7"
+      "bytes": 7915,
+      "sha256": "e51bd07d656171aca24253e00dd376aeca06ee51b7e678b04ad1d91d0dfbf8d9"
     },
     {
       "caminho": "STATUS_PUBLICACAO_E_TREINO.md",
-      "bytes": 1579,
-      "sha256": "63ee29fc9588b2a7e54373f21d00cacd69d7ab7ddda344ed97b80fbe012bea4a"
+      "bytes": 2193,
+      "sha256": "c0f6d4dd83c835e3b003b2c1d5cfbe8779d8d6f0c0f6a9ee71f9d3f6115029cf"
     },
     {
       "caminho": "dados/base_analitica_sintetica.csv",
@@ -60,8 +60,8 @@
     },
     {
       "caminho": "documentacao/PENDENCIAS_VALIDACAO.md",
-      "bytes": 1041,
-      "sha256": "f42b08b8d8ac275b221c1a241afef66e13e127e62a6887b822249fcacf1e442d"
+      "bytes": 2256,
+      "sha256": "a793316649795c48a752aba845c923717f867b7b88b4ad86beddc5a2379ade9f"
     },
     {
       "caminho": "documentacao/POSICIONAMENTO_PROFESSOR_E_ESCOPO.md",
@@ -70,8 +70,8 @@
     },
     {
       "caminho": "documentacao/PUBLICACAO_GITHUB.md",
-      "bytes": 1648,
-      "sha256": "2240b8de5c6e8b684433a1491f9cbeea28a9c41313c2f54685ac732de28afcf0"
+      "bytes": 2190,
+      "sha256": "7571a414ae966dc48369a9fd12f42c9523fca10645cf43941c41869764caf6d6"
     },
     {
       "caminho": "documentacao/RELATORIO_EXECUCAO_SINTETICA.md",
@@ -110,8 +110,8 @@
     },
     {
       "caminho": "piloto_usp/RELATORIO_RESULTADOS_REAIS_USP.md",
-      "bytes": 1934,
-      "sha256": "89543a928e88a4712d1ec878d4344f53a23bb266a0858b3ae1a7e74c0fe655ec"
+      "bytes": 2206,
+      "sha256": "2e62b3ef2e819288c57a9e6b07cfe01bdb7249dc1624f167afb5df3f8f5aa9cf"
     },
     {
       "caminho": "piloto_usp/resultados_reais/avaliacao_teste_real.csv",
@@ -147,6 +147,31 @@
       "caminho": "piloto_usp/resultados_reais/status_execucao_real.json",
       "bytes": 340,
       "sha256": "49ca617ed74817b93ee6b0642ca7dd382c0ecd27e1c1c281dfedc1374c6d76c8"
+    },
+    {
+      "caminho": "piloto_usp/resultados_reais/treinamento_exploratorio/Evidencias_YOLO_Exploratorio.md",
+      "bytes": 1452,
+      "sha256": "7378c128d94607127a998b5a31bb9f260ece16a1ac53c6d5db68ec9b1054f1d5"
+    },
+    {
+      "caminho": "piloto_usp/resultados_reais/treinamento_exploratorio/args.yaml",
+      "bytes": 1803,
+      "sha256": "5a361ee53d2cf3c0fb19ddbd52e2861f8d2ddc5977d1dbfdcfb4c0628f928481"
+    },
+    {
+      "caminho": "piloto_usp/resultados_reais/treinamento_exploratorio/best.pt",
+      "bytes": 5450906,
+      "sha256": "2c2902e0727263c5495d777c4ffdfc8aa1a095f4b900d6a3480ed3dff75e8d37"
+    },
+    {
+      "caminho": "piloto_usp/resultados_reais/treinamento_exploratorio/last.pt",
+      "bytes": 5450906,
+      "sha256": "7e6ba48e8dda85a74749df7c11b4e76484b367dd5783254652b61d104e4d95d3"
+    },
+    {
+      "caminho": "piloto_usp/resultados_reais/treinamento_exploratorio/results.csv",
+      "bytes": 297,
+      "sha256": "21740ecda72b3f132ebe35edb255272e25387ffbff4294d52fae7027bd6977c5"
     },
     {
       "caminho": "requirements.txt",
