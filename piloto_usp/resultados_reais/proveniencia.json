@@ -1,0 +1,14 @@
+{
+  "titulo": "Truck Image Dataset",
+  "doi": "10.5281/zenodo.7695824",
+  "record_id": "7695824",
+  "arquivo": "Truck.zip",
+  "bytes_download": 640615614,
+  "checksum_origem": "md5:23b79f5c3a5225c57b73c3b1327514ef",
+  "sha256_local": "5afc59cafab0584e4183b1fa6a627bd322faec1f394d32cd18a51f0ce561c6b7",
+  "url_download": "https://zenodo.org/api/records/7695824/files/Truck.zip/content",
+  "licenca": {
+    "id": "cc-by-4.0"
+  },
+  "versao": "2.0.0"
+}

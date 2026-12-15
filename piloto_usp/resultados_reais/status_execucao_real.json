@@ -1,0 +1,12 @@
+{
+  "fonte": "Truck Image Dataset v2.0.0 (USP / Zenodo)",
+  "imagens_reais_pareadas": 727,
+  "videos_grupos_inferidos": 36,
+  "treino": 369,
+  "validacao": 141,
+  "teste_reservado": 217,
+  "treinamento_yolo_realizado": true,
+  "comparacao_gerada": true,
+  "resultado_yolo_real_disponivel": true,
+  "deteccao_eixo_suspenso_validada": false
+}
