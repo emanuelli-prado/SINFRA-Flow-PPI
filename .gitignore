@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pt
+Truck.zip
+piloto_usp/brutos/
+piloto_usp/runs/
+SINFRA_PPI_REAL/brutos/
+sinfrappicolab_saida/
+.env
+.DS_Store
+SINFRA_PPI_REAL/
+runs/
+*.pt.tmp
+.venv/

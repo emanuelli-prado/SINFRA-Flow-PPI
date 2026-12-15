@@ -1,0 +1,197 @@
+{
+  "data_local": "2026-12-14",
+  "notebook_principal": {
+    "celulas_de_codigo": 28,
+    "execucao_local_padrao": true,
+    "arquivos_de_saida_identicos": 8,
+    "opcao_EXECUTAR_VALIDACAO_REAL": false
+  },
+  "auditoria_usp": {
+    "execucao_local_com_planilha_portatil": true,
+    "imagens_na_planilha": 727,
+    "teste": 217,
+    "mae_baseline": 1.6313,
+    "mae_yolo": 116.106,
+    "treino_repetido_nesta_conferencia": false,
+    "map50_recalculado": false
+  },
+  "scripts_verificados": [
+    "scripts/verificar_entrega.py",
+    "scripts/auditar_resultados_usp.py"
+  ],
+  "testes_integridade_aprovados": 10,
+  "notebooks_com_sintaxe_verificada": 4,
+  "teste_conversao_labelme_exemplo_artificial": true,
+  "arquivos_exceto_este_manifesto": [
+    {
+      "caminho": ".gitignore",
+      "bytes": 190,
+      "sha256": "9d3539367644696a401c31bfc7bdfa9acaa680a81190996c876cfb44d821c133"
+    },
+    {
+      "caminho": "README.md",
+      "bytes": 7005,
+      "sha256": "7b1976fd9eb8552837b9a68ce06f3d4f094ba67ce658e25c7ce154d051f5f931"
+    },
+    {
+      "caminho": "STATUS_PUBLICACAO_E_TREINO.md",
+      "bytes": 1638,
+      "sha256": "9a9d57635d3eab41e67f21a0850d7ccf1093e1bca4173188127cf8e2c84cfddb"
+    },
+    {
+      "caminho": "dados/base_analitica_sintetica.csv",
+      "bytes": 28433,
+      "sha256": "a3a50aa62a85fd7bb112d40d8ac68a755b927fe40563b73d7e8c7c40b0c5037b"
+    },
+    {
+      "caminho": "dados/vistas_sinteticas.csv",
+      "bytes": 104020,
+      "sha256": "e30ed408ed8ef37e8ae8e081d02b09c0c63d19831d2ef5c56cb07fa2b933ae25"
+    },
+    {
+      "caminho": "documentacao/AUDITORIA_NUMERICA_USP.json",
+      "bytes": 783,
+      "sha256": "9d599272b1b78d562beca01e60d0309b296885098dc919209cd841b3665d7194"
+    },
+    {
+      "caminho": "documentacao/CONTRATO_V37.md",
+      "bytes": 1754,
+      "sha256": "fd12a4590f7cd9ca86499413fad5966b5960f600de3c8f605c448b8c493cae04"
+    },
+    {
+      "caminho": "documentacao/PENDENCIAS_VALIDACAO.md",
+      "bytes": 1275,
+      "sha256": "62ff5d32e1dd9705fe0b460cda9df0f48a8bace6bc39b94082ad2a3e03823fd3"
+    },
+    {
+      "caminho": "documentacao/POSICIONAMENTO_PROFESSOR_E_ESCOPO.md",
+      "bytes": 737,
+      "sha256": "3619351d5d3c847d4e24d088e3e4ca10f2a3dc0ac70878f286a941ccf3b3d014"
+    },
+    {
+      "caminho": "documentacao/PUBLICACAO_GITHUB.md",
+      "bytes": 1648,
+      "sha256": "2240b8de5c6e8b684433a1491f9cbeea28a9c41313c2f54685ac732de28afcf0"
+    },
+    {
+      "caminho": "documentacao/RELATORIO_EXECUCAO_SINTETICA.md",
+      "bytes": 1126,
+      "sha256": "f600bd5bcebea1aecd2c133fa3008a6fc06a45a54bfcd1b958f32d25d633c837"
+    },
+    {
+      "caminho": "etl/etl_sinfra_flow.py",
+      "bytes": 3467,
+      "sha256": "206475c5100259c3549e571deb8977698f7fe0c9008d96de63b074f591754b65"
+    },
+    {
+      "caminho": "notebooks/03_AUDITORIA_PILOTO_USP_RESULTADOS.ipynb",
+      "bytes": 75950,
+      "sha256": "608cd09d53d93feaf5e37c456507f7671630bc8d8eebebb2afc1e4aa568b5bf1"
+    },
+    {
+      "caminho": "notebooks/PPI_SINFRA_Flow_DO_DADO_AO_MVP_original.ipynb",
+      "bytes": 83861,
+      "sha256": "c71c2161c60a7d4feb5ca2dd5c8388ba58c6de2199cb0a5412749c81f1b2ce18"
+    },
+    {
+      "caminho": "notebooks/PPI_SINFRA_Flow_UNIFICADO_USP.ipynb",
+      "bytes": 160165,
+      "sha256": "bf9b3787c505be43330e75f9c9658e0ba83c17efe28d24c86de42cd3f3c84bea"
+    },
+    {
+      "caminho": "notebooks/SINFRA_Flow_Treinamento_USP_Independente_Colab.ipynb",
+      "bytes": 37458,
+      "sha256": "26dbe47158b82f34d9dab756a51f8866e2b3f8c56d1d6e958c29d81e31ca99e3"
+    },
+    {
+      "caminho": "piloto_usp/PROTOCOLO_EXECUCAO_USP.md",
+      "bytes": 2976,
+      "sha256": "ea60a588084ff96d6ae678a6cb61eee3e4803e42ac674cd797f53d682e9250cd"
+    },
+    {
+      "caminho": "piloto_usp/RELATORIO_RESULTADOS_REAIS_USP.md",
+      "bytes": 3149,
+      "sha256": "cdab583147c418f975d4aeef112804473ccdd8ee657b05e81b243f28fb04e2e1"
+    },
+    {
+      "caminho": "piloto_usp/resultados_reais/avaliacao_teste_real.csv",
+      "bytes": 13995,
+      "sha256": "461ea77cfb4e983cff578825894547212af38e08046d4bbfc7630dfccb02647e"
+    },
+    {
+      "caminho": "piloto_usp/resultados_reais/comparacao_baseline_yolo_REAL.csv",
+      "bytes": 183,
+      "sha256": "4d1a51d7bf2997b7021a828e4062d1b9c47c1ab5329836974d9cc5a870569789"
+    },
+    {
+      "caminho": "piloto_usp/resultados_reais/diagnostico_contagem_REAL.png",
+      "bytes": 106005,
+      "sha256": "4e2c701b73dc31b6ba9e41f6c02e237bf8aabc16cd7c82abc1980dd7a972624f"
+    },
+    {
+      "caminho": "piloto_usp/resultados_reais/protocolo_split_PORTATIL.csv",
+      "bytes": 105279,
+      "sha256": "3513fbc9ad3978189e01af4091aaa4a44acab284ad3033953cbe6c1eeca83e0a"
+    },
+    {
+      "caminho": "piloto_usp/resultados_reais/proveniencia.json",
+      "bytes": 449,
+      "sha256": "e974f8bf35dd0b9a911f091d30c75714617535f4a087a9d58322c28c6ccbc0ec"
+    },
+    {
+      "caminho": "piloto_usp/resultados_reais/ranking_revisao_REAL.csv",
+      "bytes": 14431,
+      "sha256": "8f68029c3329e6d897285b7f92d1a3aa9fb45f78d7d04ad6070d00373536f5a9"
+    },
+    {
+      "caminho": "piloto_usp/resultados_reais/status_execucao_real.json",
+      "bytes": 340,
+      "sha256": "49ca617ed74817b93ee6b0642ca7dd382c0ecd27e1c1c281dfedc1374c6d76c8"
+    },
+    {
+      "caminho": "requirements.txt",
+      "bytes": 85,
+      "sha256": "8b6bc21ba601d9752d2578958b8d8d6e30907326f4f2484a65564ad2fbd093ce"
+    },
+    {
+      "caminho": "saida/cenarios_orcamento_SINTETICO.csv",
+      "bytes": 136,
+      "sha256": "efe509749e24e43c50b4b0a3a655da36d38ef0a596c51e21443fd452e2ad2f61"
+    },
+    {
+      "caminho": "saida/comparacao_baseline_modelo_SINTETICO.csv",
+      "bytes": 180,
+      "sha256": "702520b940055f447aaed7606a584da54203715f5d5dda302c563dcb3480f001"
+    },
+    {
+      "caminho": "saida/comparacao_estrategias_SINTETICO.csv",
+      "bytes": 186,
+      "sha256": "e23f009e3cc7dc2a52f9559a7904f90746f7ecb462f7cda34dbb5a01b2882d4f"
+    },
+    {
+      "caminho": "saida/dashboard_sinfra_flow_SINTETICO.html",
+      "bytes": 16095,
+      "sha256": "0664e250a4d5771bfa16bdc6073a10cf21d54e838e876cdcabd7198e1744fa43"
+    },
+    {
+      "caminho": "saida/previsoes_SINTETICAS.csv",
+      "bytes": 13434,
+      "sha256": "0098b9f1b0a5827e1dc650f143eb54b6573b971d23e5d00e289c3c182d6a4cf2"
+    },
+    {
+      "caminho": "saida/ranking_decisao_SINTETICO.csv",
+      "bytes": 1558,
+      "sha256": "8a63ed35e3280a1f5118ade075be6b53fd76b44296b5d80b3a875f3cbc5eb04a"
+    },
+    {
+      "caminho": "scripts/auditar_resultados_usp.py",
+      "bytes": 1839,
+      "sha256": "888ca70a20f97d1d335a9e66eea79a25d77e6cecf098d4b6a9d05217717311d5"
+    },
+    {
+      "caminho": "scripts/verificar_entrega.py",
+      "bytes": 3035,
+      "sha256": "0960bc59bb93defb9c7bf5c9942ba01e284b28b47ea4f73cb75258dcc6c808d7"
+    }
+  ]
+}
