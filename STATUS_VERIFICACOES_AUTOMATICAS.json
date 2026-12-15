@@ -30,13 +30,13 @@
     },
     {
       "caminho": "README.md",
-      "bytes": 7005,
-      "sha256": "7b1976fd9eb8552837b9a68ce06f3d4f094ba67ce658e25c7ce154d051f5f931"
+      "bytes": 7110,
+      "sha256": "8817bfeb777f7baad15bfef6a64fc5533969f279b5727b50d338e865d520b0a7"
     },
     {
       "caminho": "STATUS_PUBLICACAO_E_TREINO.md",
-      "bytes": 1638,
-      "sha256": "9a9d57635d3eab41e67f21a0850d7ccf1093e1bca4173188127cf8e2c84cfddb"
+      "bytes": 1579,
+      "sha256": "63ee29fc9588b2a7e54373f21d00cacd69d7ab7ddda344ed97b80fbe012bea4a"
     },
     {
       "caminho": "dados/base_analitica_sintetica.csv",
@@ -60,13 +60,13 @@
     },
     {
       "caminho": "documentacao/PENDENCIAS_VALIDACAO.md",
-      "bytes": 1275,
-      "sha256": "62ff5d32e1dd9705fe0b460cda9df0f48a8bace6bc39b94082ad2a3e03823fd3"
+      "bytes": 1041,
+      "sha256": "f42b08b8d8ac275b221c1a241afef66e13e127e62a6887b822249fcacf1e442d"
     },
     {
       "caminho": "documentacao/POSICIONAMENTO_PROFESSOR_E_ESCOPO.md",
-      "bytes": 737,
-      "sha256": "3619351d5d3c847d4e24d088e3e4ca10f2a3dc0ac70878f286a941ccf3b3d014"
+      "bytes": 955,
+      "sha256": "50d092f7369da123c8ab44d1b9b079d83bf761df248ee17265626097faa183f3"
     },
     {
       "caminho": "documentacao/PUBLICACAO_GITHUB.md",
@@ -85,33 +85,33 @@
     },
     {
       "caminho": "notebooks/03_AUDITORIA_PILOTO_USP_RESULTADOS.ipynb",
-      "bytes": 75950,
-      "sha256": "608cd09d53d93feaf5e37c456507f7671630bc8d8eebebb2afc1e4aa568b5bf1"
+      "bytes": 76202,
+      "sha256": "aad23388d4ccfef4a8f4548e60eb9a8b5ad247727bf5f12e725d210da72fc4bb"
     },
     {
       "caminho": "notebooks/PPI_SINFRA_Flow_DO_DADO_AO_MVP_original.ipynb",
-      "bytes": 83861,
-      "sha256": "c71c2161c60a7d4feb5ca2dd5c8388ba58c6de2199cb0a5412749c81f1b2ce18"
+      "bytes": 81143,
+      "sha256": "69fbb0edc94403527bda3110e96a1d4f49f9d2a157e460a323d5e17e20d49435"
     },
     {
       "caminho": "notebooks/PPI_SINFRA_Flow_UNIFICADO_USP.ipynb",
-      "bytes": 160165,
-      "sha256": "bf9b3787c505be43330e75f9c9658e0ba83c17efe28d24c86de42cd3f3c84bea"
+      "bytes": 151369,
+      "sha256": "78628fd81f7f32c78f29f0902e50df81d3d33db497ac5f563b52d05766cfb2b9"
     },
     {
       "caminho": "notebooks/SINFRA_Flow_Treinamento_USP_Independente_Colab.ipynb",
-      "bytes": 37458,
-      "sha256": "26dbe47158b82f34d9dab756a51f8866e2b3f8c56d1d6e958c29d81e31ca99e3"
+      "bytes": 33600,
+      "sha256": "ace2a74f7247330ce45fd040be6df941c9bb6d97d7d77ce7101aeff20756c7df"
     },
     {
       "caminho": "piloto_usp/PROTOCOLO_EXECUCAO_USP.md",
-      "bytes": 2976,
-      "sha256": "ea60a588084ff96d6ae678a6cb61eee3e4803e42ac674cd797f53d682e9250cd"
+      "bytes": 2006,
+      "sha256": "817edad298302d4cabc91388518dd03b412639f179d7291b28b0aa6529d32f40"
     },
     {
       "caminho": "piloto_usp/RELATORIO_RESULTADOS_REAIS_USP.md",
-      "bytes": 3149,
-      "sha256": "cdab583147c418f975d4aeef112804473ccdd8ee657b05e81b243f28fb04e2e1"
+      "bytes": 1934,
+      "sha256": "89543a928e88a4712d1ec878d4344f53a23bb266a0858b3ae1a7e74c0fe655ec"
     },
     {
       "caminho": "piloto_usp/resultados_reais/avaliacao_teste_real.csv",
