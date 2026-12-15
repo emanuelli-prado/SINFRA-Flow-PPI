@@ -1,17 +1,13 @@
 # Limites e próximos testes
 
-## Classificação e otimização
+## Classificação e seleção de passagens
 
-A demonstração usa dados sintéticos. Para uma validação externa, será necessário definir critérios de revisão humana, obter dados autorizados, preservar a independência entre grupos de treino e teste e comparar a fila com decisões observadas. O benefício estimado na simulação não mede economia financeira ou aumento real da produtividade.
+A primeira etapa de uma validação externa seria definir os critérios de revisão humana e obter dados autorizados. Com tempos observados e decisões de auditores, poderíamos comparar o benefício estimado com o número de casos efetivamente confirmados. Os pontos da simulação não medem economia financeira nem produtividade institucional.
 
-## Piloto de visão computacional
+## Piloto de contagem
 
-1. Conferir a origem e os rótulos das imagens, incluindo as caixas de cada eixo e os grupos de vídeo inferidos dos nomes.
-2. Preservar os pesos, os logs e os parâmetros da execução original para comparação.
-3. Inspecionar as detecções e a conversão das anotações para investigar a supercontagem. O motivo do erro permanece em aberto.
-4. Usar apenas treino e validação para decidir ajustes. Reservar um conjunto independente para a próxima avaliação.
-5. Documentar as diferenças entre uma nova execução e os arquivos recebidos, incluindo MAE, acerto exato e mAP50.
+O detector superestimou todas as contagens do teste. Para investigar a origem da diferença, propomos examinar as caixas de referência, a conversão das coordenadas e as detecções nas imagens de treino e validação. Uma nova avaliação precisa de um teste independente dos ajustes realizados.
 
-## Reprodução por outra pessoa
+## Reprodução
 
-Uma pessoa que não preparou o projeto pode seguir o [roteiro de conferência](PUBLICACAO_GITHUB.md) em um ambiente novo. Registre o commit, as versões das bibliotecas e os resultados da execução.
+Conferimos localmente os resultados da simulação e os cálculos dos CSVs. O [roteiro de reprodução](PUBLICACAO_GITHUB.md) permite que outra equipe repita as etapas e registre diferenças de ambiente. Essa conferência local não equivale à revisão cruzada por outro grupo.
